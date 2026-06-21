@@ -1,0 +1,6 @@
+{
+  "name": "promptreel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video-to-prompt website: drop a clip, get an AI video-generation prompt back."
+}
